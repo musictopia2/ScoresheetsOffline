@@ -12,7 +12,10 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.Components.Gateway" Version="11.0.0" PrivateAssets="all" />
-    <PackageReference Include="Musictopia2.BasicBlazorLibrary" Version="11.0.4" />
+    <PackageReference Include="Musictopia2.BasicBlazorLibrary" Version="11.0.7" />
+    <PackageReference Include="Musictopia2.Scoresheets.ChinazoLibrary" Version="11.0.1" />
+    <PackageReference Include="Musictopia2.Scoresheets.CoreLibrary" Version="11.0.3" />
+    <PackageReference Include="Musictopia2.Scoresheets.CousinsLibrary" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>
